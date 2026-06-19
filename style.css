@@ -1,0 +1,142 @@
+* {
+font-family: JetBrainsMono Nerd Font;
+font-size: 13px;
+color: #cce5ed;
+}
+
+window#waybar {
+border: 1px rgba(90, 89, 89, 0.2);
+background: rgba(90, 89, 89, 0.4);
+border-radius: 30px;
+margin: 5px;
+padding: 5px;
+}
+
+#network {
+color: rgb(255, 255, 255);
+padding: 1px;
+margin: 3px;
+font-weight: bold;
+}
+
+#custom-swifi {
+margin: 3px;
+padding: 0px;
+color: rgb(210, 196, 0);
+background-image: url("/your-path/icons8-repeat-50.png");
+background-size: 18px 18px;  /* image size */
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#clock {
+border-radius: 30px;
+margin: 0px;
+padding: 0px;
+margin-right: 0px;
+font-weight: bold;
+color: rgba(255, 255, 255, 0.8);
+border: 1px solid rgba(255, 255, 255, 0.5);
+background-image: url("yourpath/8169674.jpg");
+background-size: 70px 70px;  /* image size */
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#custom-brave {
+padding: 1px;
+margin: 3px;
+font-weight: bold;
+background-image: url("/your-path/icons8-brave-web-browser-50.png");
+background-size: 20px 20px;  /* image size */
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#custom-scripts {
+color: rgb(75, 158, 232);
+padding: 1px;
+margin: 3px;
+margin-left: 10px;
+font-weight: bold;
+background-image: url("your-path/arch.png");
+background-size: 18px 18px;  /* image size */
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#custom-btop {
+color: rgb(173, 222, 160);
+padding: 1px;
+margin-left: 3px;
+margin-right: 5px;
+font-weight: bold;
+background-image: url("/your-path/bar-graph.png");
+background-size: 17px 17px;  /* image size */
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#pulseaudio {
+border-radius: 34px;
+margin-left: 2px;
+margin-right: 2px;
+padding-left: 1px;
+padding-right: 1px;
+background: rgba(126, 125, 138, 0.0);
+font-weight: bold;
+}
+
+#custom-notification {
+margin-left: 5px;
+margin-right: 5px;
+padding: 0px;
+color: rgb(215, 226, 126);
+background-image: url("your-path/icons8-bell-50.png");
+background-size: 25px 25px;  /* image size */
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#custom-menu {
+margin-left: 5px;
+margin-right: 5px;
+padding: 0px;
+color: rgb(215, 226, 126);
+background-image: url("/your-path/icons8-computer-50.png");
+background-size: 20px 20px;  /* image size */
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#workspaces {
+background: rgba(0, 0, 0, 0.15);
+border-radius: 34px;
+margin-left: 4px;
+margin-right: 4px;
+}
+
+#workspaces button {
+background: rgba(80, 80, 80, 0.0);
+color: #008994;
+border-radius: 34px;
+padding-left: 2px;
+padding-right: 2px;
+padding-bottom: 0px;
+padding-top: 0px;
+margin: 0px;
+}
+
+#workspaces button.active {
+border: 1px solid rgba(255, 255, 255, 0.2);
+background: rgba(255, 255, 255, 0.5);
+color: rgb(255, 255, 255);
+margin: 5px;
+padding-right: 20px;
+padding-left: 20px;
+border-radius: 34px;
+background-image: url("/your-path/5528913.jpg");
+background-size: 65px 65px;  /* image size */
+background-repeat: no-repeat;
+background-position: center;
+}
