@@ -6,9 +6,10 @@ You can read how this config works. You can also customize it just like the styl
 # Added
 New icons :D
 
-# Live Wallpaper
+# Live Wallpaper - Optional
 You can download the mp4 wallpaper that I'm using. I already uploaded it in the main branch. Feel free to use it!
 You can use it using mpvpaper like this "mpvpaper '*' /home/user/live-wallpapers/toads.mp4 --mpv-options "loop panscan=1.0"".
+If you're using hyprland, you can put it on exec-once in .config/hypr/hyprland.conf
 
 # Recommendations
 You can view the image of the file if you want to check it.
