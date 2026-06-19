@@ -6,6 +6,10 @@ You can read how this config works. You can also customize it just like the styl
 # Added
 New icons :D
 
+# Live Wallpaper
+You can download the mp4 wallpaper that I'm using. I already uploaded it in the main branch. Feel free to use it!
+You can use it using mpvpaper like this "mpvpaper '*' /home/user/live-wallpapers/toads.mp4 --mpv-options "loop panscan=1.0"".
+
 # Recommendations
 You can view the image of the file if you want to check it.
 As for me, I would want to put it inside my .config/hypr/hyprland.conf exec-once so that It should be automatically work.
@@ -24,5 +28,3 @@ at custom/scripts(config) and custom-scripts(.css), you can definitely customize
 * brave (or your own preferred browser)
 * JetBrainsMono Nerd Font (or your preferred font)
 * wofi or rofi (It's my launcher, you can customize it freely)
-
-#
